@@ -21,11 +21,19 @@ const NAV = [
 
 const SPRING = { type: "spring", stiffness: 380, damping: 30 } as const;
 
-export function Mark({ className = "h-9 w-9" }: { className?: string }) {
+export function Mark({ className = "h-9 w-9", tone = "auto" }: { className?: string; tone?: "auto" | "light" }) {
   return (
     <span className={`inline-flex shrink-0 items-center justify-center ${className}`}>
-      {/* eslint-disable-next-line @next/next/no-img-element -- tiny static logo, no optimisation needed */}
-      <img src="/logo-mark.png" alt="" className="h-full w-full object-contain" />
+      {/* eslint-disable @next/next/no-img-element -- tiny static logo, no optimisation needed */}
+      {tone === "light" ? (
+        <img src="/logo-mark-light.png" alt="" className="h-full w-full object-contain" />
+      ) : (
+        <>
+          <img src="/logo-mark.png" alt="" className="mark-day h-full w-full object-contain" />
+          <img src="/logo-mark-light.png" alt="" className="mark-night h-full w-full object-contain" />
+        </>
+      )}
+      {/* eslint-enable @next/next/no-img-element */}
     </span>
   );
 }
@@ -47,7 +55,7 @@ export function Sidebar() {
       <header className="surface-raised fixed inset-x-3 top-3 z-30 flex items-center justify-between rounded-full border border-line py-1.5 pl-2 pr-1.5 md:hidden">
         <Link href="/" className="flex items-center gap-2">
           <Mark className="h-8 w-8" />
-          <span className="text-[15px] font-bold tracking-tight text-ink">Doc<span className="text-accent-ink">Intel</span></span>
+          <span className="text-[15px] font-bold tracking-tight text-ink">Doc<span className="text-brand">Intel</span></span>
         </Link>
         <div className="flex items-center gap-1.5">
           <span
@@ -94,10 +102,10 @@ export function Sidebar() {
       <aside className="surface-dark-pill sticky top-[calc(var(--frame-pad)+0.75rem)] hidden h-[calc(100vh-2*var(--frame-pad)-1.5rem)] w-60 shrink-0 flex-col overflow-hidden rounded-[26px] px-3.5 py-6 md:flex">
 
         <Link href="/" className="relative flex items-center gap-3 px-2">
-          <Mark />
+          <Mark tone="light" />
           <div className="leading-tight">
             <div className="text-lg font-bold tracking-tight">
-              Doc<span className="text-[#f0a07c]">Intel</span>
+              Doc<span className="text-[#6f9bff]">Intel</span>
             </div>
           </div>
         </Link>

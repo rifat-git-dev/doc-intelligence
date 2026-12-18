@@ -531,3 +531,19 @@ main .grid > * {
   font-weight: 600;
   letter-spacing: -0.01em;
 }
+
+/* Logo: the dark-ink mark on light surfaces, the light mark on dark ones */
+.mark-night { display: none; }
+html[data-mode="dark"] .mark-day { display: none; }
+html[data-mode="dark"] .mark-night { display: block; }
+@media (prefers-color-scheme: dark) {
+  html[data-mode="system"] .mark-day { display: none; }
+  html[data-mode="system"] .mark-night { display: block; }
+}
+
+/* Wordmark blue, taken from the logo */
+.text-brand { color: #2d62df; }
+html[data-mode="dark"] .text-brand { color: #6f9bff; }
+@media (prefers-color-scheme: dark) {
+  html[data-mode="system"] .text-brand { color: #6f9bff; }
+}
