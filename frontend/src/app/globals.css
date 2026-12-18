@@ -1,0 +1,533 @@
+@import "tailwindcss";
+
+/*
+  Design system: soft, tactile "ceramic and paper" surfaces on a warm stone backdrop.
+
+  Four elevations, all driven by the variables below so light and dark mode switch together:
+    .surface-sheet      the large canvas that holds a page
+    .surface-raised     cards and raised controls (light rim top-left, warm shadow bottom-right)
+    .surface-inset      recessed wells: inputs, tracks, segmented-control grooves
+    .surface-dark-pill  matte obsidian chrome: navigation, primary buttons
+
+  Easy knobs: --accent (status/active colour), --shadow-strength (softness of every shadow),
+  --frame-pad (space around the sheet on desktop).
+
+  Mode: <html data-mode="light|dark|system">, set before first paint by the script in layout.tsx.
+*/
+:root {
+  --frame-pad: 1.25rem;
+  --shadow-strength: 1;
+
+  --backdrop: #dbd5cc;
+  --backdrop-2: #d1cac0;
+  --sheet: #f4f1ec;
+  --raised-top: #faf8f5;
+  --raised-bottom: #f2efea;
+  --well: #e9e4dc;
+  --obsidian: #1e1d1b;
+  --obsidian-2: #2b2a27;
+  --on-obsidian: #f7f5f1;
+
+  --ink: #1f1e1c;
+  --ink-2: #48433d;
+  --muted: #6b655d;
+  --subtle: #8e877e;
+  --hairline: rgb(38 33 26 / 0.08);
+  --hairline-2: rgb(38 33 26 / 0.14);
+  --highlight: rgb(255 255 255 / 0.78);
+
+  --accent: #df6b3b;
+  --accent-ink: #a94a22;
+  --accent-soft: #f6e2d6;
+  --sage: #2e9b78;
+  --slate: #6e7782;
+  --sand: #cbbfa9;
+
+  --ok: #24805f;
+  --ok-soft: #dfeee6;
+  --warn: #95580f;
+  --warn-soft: #f4e7cf;
+  --bad: #b3412f;
+  --bad-soft: #f5dfd8;
+  --info: #535c67;
+  --info-soft: #e4e5e3;
+
+  --sh-sheet: 0 30px 70px rgb(45 38 28 / calc(0.1 * var(--shadow-strength))), 0 6px 18px rgb(45 38 28 / calc(0.05 * var(--shadow-strength))),
+    inset 0 1px 0 rgb(255 255 255 / 0.85);
+  --sh-raised: 8px 10px 22px rgb(45 38 28 / calc(0.07 * var(--shadow-strength))), -4px -4px 12px rgb(255 255 255 / 0.8),
+    inset 0 1px 0 rgb(255 255 255 / 0.9);
+  --sh-raised-hover: 12px 16px 30px rgb(45 38 28 / calc(0.1 * var(--shadow-strength))), -5px -5px 14px rgb(255 255 255 / 0.85),
+    inset 0 1px 0 rgb(255 255 255 / 0.9);
+  --sh-inset: inset 2px 3px 6px rgb(45 38 28 / calc(0.09 * var(--shadow-strength))), inset -2px -2px 5px rgb(255 255 255 / 0.75);
+  --sh-dark: 0 10px 24px rgb(30 29 27 / calc(0.22 * var(--shadow-strength))), 0 2px 5px rgb(30 29 27 / 0.12), inset 0 1px 0 rgb(255 255 255 / 0.16);
+  --focus-halo: 0 0 0 3px color-mix(in srgb, var(--accent) 32%, transparent);
+  color-scheme: light;
+}
+
+/* Dark mode: anodised aluminium. Repeated for "system" inside the media query (CSS cannot share it). */
+html[data-mode="dark"] {
+  color-scheme: dark;
+  --backdrop: #0f0e0d;
+  --backdrop-2: #141311;
+  --sheet: #1b1a18;
+  --raised-top: #262522;
+  --raised-bottom: #211f1d;
+  --well: #151412;
+  --obsidian: #0c0b0a;
+  --obsidian-2: #181715;
+  --ink: #f3efe8;
+  --ink-2: #d3ccc1;
+  --muted: #aaa297;
+  --subtle: #8a8378;
+  --hairline: rgb(255 255 255 / 0.07);
+  --hairline-2: rgb(255 255 255 / 0.12);
+  --highlight: rgb(255 255 255 / 0.06);
+  --accent: #ec7d4e;
+  --accent-ink: #f4a27e;
+  --accent-soft: #3a2116;
+  --ok: #5cc69f;
+  --ok-soft: #142a22;
+  --warn: #e3b061;
+  --warn-soft: #33270f;
+  --bad: #f0866f;
+  --bad-soft: #3a1a14;
+  --info: #b5bcc4;
+  --info-soft: #24262a;
+  --sh-sheet: 0 30px 70px rgb(0 0 0 / 0.5), inset 0 1px 0 rgb(255 255 255 / 0.05);
+  --sh-raised: 8px 10px 22px rgb(0 0 0 / 0.42), -3px -3px 10px rgb(255 255 255 / 0.025), inset 0 1px 0 rgb(255 255 255 / 0.06);
+  --sh-raised-hover: 12px 16px 30px rgb(0 0 0 / 0.5), -3px -3px 10px rgb(255 255 255 / 0.03), inset 0 1px 0 rgb(255 255 255 / 0.07);
+  --sh-inset: inset 2px 3px 6px rgb(0 0 0 / 0.45), inset -1px -1px 3px rgb(255 255 255 / 0.04);
+  --sh-dark: 0 10px 24px rgb(0 0 0 / 0.5), inset 0 1px 0 rgb(255 255 255 / 0.1);
+}
+@media (prefers-color-scheme: dark) {
+  html[data-mode="system"] {
+    color-scheme: dark;
+    --backdrop: #0f0e0d;
+    --backdrop-2: #141311;
+    --sheet: #1b1a18;
+    --raised-top: #262522;
+    --raised-bottom: #211f1d;
+    --well: #151412;
+    --obsidian: #0c0b0a;
+    --obsidian-2: #181715;
+    --ink: #f3efe8;
+    --ink-2: #d3ccc1;
+    --muted: #aaa297;
+    --subtle: #8a8378;
+    --hairline: rgb(255 255 255 / 0.07);
+    --hairline-2: rgb(255 255 255 / 0.12);
+    --highlight: rgb(255 255 255 / 0.06);
+    --accent: #ec7d4e;
+    --accent-ink: #f4a27e;
+    --accent-soft: #3a2116;
+    --ok: #5cc69f;
+    --ok-soft: #142a22;
+    --warn: #e3b061;
+    --warn-soft: #33270f;
+    --bad: #f0866f;
+    --bad-soft: #3a1a14;
+    --info: #b5bcc4;
+    --info-soft: #24262a;
+    --sh-sheet: 0 30px 70px rgb(0 0 0 / 0.5), inset 0 1px 0 rgb(255 255 255 / 0.05);
+    --sh-raised: 8px 10px 22px rgb(0 0 0 / 0.42), -3px -3px 10px rgb(255 255 255 / 0.025), inset 0 1px 0 rgb(255 255 255 / 0.06);
+    --sh-raised-hover: 12px 16px 30px rgb(0 0 0 / 0.5), -3px -3px 10px rgb(255 255 255 / 0.03), inset 0 1px 0 rgb(255 255 255 / 0.07);
+    --sh-inset: inset 2px 3px 6px rgb(0 0 0 / 0.45), inset -1px -1px 3px rgb(255 255 255 / 0.04);
+    --sh-dark: 0 10px 24px rgb(0 0 0 / 0.5), inset 0 1px 0 rgb(255 255 255 / 0.1);
+  }
+}
+
+@theme inline {
+  /* Legacy names are kept so every component follows the new surfaces without edits. */
+  --color-paper: var(--well);
+  --color-paper-2: color-mix(in srgb, var(--well) 70%, var(--sand));
+  --color-card: var(--raised-top);
+  --color-surface: var(--raised-top);
+  --color-surface-2: var(--sheet);
+  --color-canvas: var(--sheet);
+  --color-well: var(--well);
+  --color-sheet: var(--sheet);
+  --color-obsidian: var(--obsidian);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-subtle: var(--subtle);
+  --color-line: var(--hairline);
+  --color-line-2: var(--hairline-2);
+  --color-navy: var(--obsidian);
+  --color-navy-2: var(--obsidian-2);
+  --color-rail: var(--obsidian);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-cobalt: var(--slate);
+  --color-sage: var(--sage);
+  --color-slate: var(--slate);
+  --color-sand: var(--sand);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --font-sans: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+
+html {
+  background: var(--backdrop);
+}
+body {
+  color: var(--ink);
+  font-family: var(--font-ui), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: linear-gradient(165deg, var(--backdrop) 0%, var(--backdrop-2) 100%);
+  background-attachment: fixed;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+/* Windows copies a <select>'s text colour into its open list; keep options readable in both modes. */
+select :is(option, optgroup) {
+  color: var(--ink);
+  background-color: var(--raised-top);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+
+@layer components {
+  /* ---- The four elevations ---- */
+  .surface-sheet {
+    background: var(--sheet);
+    box-shadow: var(--sh-sheet);
+  }
+  .surface-raised {
+    background: linear-gradient(180deg, var(--raised-top) 0%, var(--raised-bottom) 100%);
+    box-shadow: var(--sh-raised);
+  }
+  .surface-inset {
+    background: var(--well);
+    box-shadow: var(--sh-inset);
+  }
+  .surface-dark-pill {
+    color: var(--on-obsidian);
+    background: linear-gradient(180deg, var(--obsidian-2) 0%, var(--obsidian) 100%);
+    box-shadow: var(--sh-dark);
+  }
+
+  /* ---- Cards ---- */
+  .card {
+    position: relative;
+    border-radius: 1.5rem;
+    border: 1px solid var(--hairline);
+    background: linear-gradient(180deg, var(--raised-top) 0%, var(--raised-bottom) 100%);
+    box-shadow: var(--sh-raised);
+    transition:
+      box-shadow 0.3s ease-out,
+      translate 0.3s ease-out,
+      background-color 0.3s;
+  }
+  /* Small linked card (overview figures) */
+  .tile {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    border-radius: 1.25rem;
+    border: 1px solid var(--hairline);
+    background: linear-gradient(180deg, var(--raised-top) 0%, var(--raised-bottom) 100%);
+    padding: 1.25rem;
+    box-shadow: var(--sh-raised);
+    transition:
+      box-shadow 0.3s ease-out,
+      translate 0.3s ease-out;
+  }
+  @media (hover: hover) {
+    :is(a, button).card:hover,
+    .tile:hover,
+    .lift:hover {
+      translate: 0 -2px;
+      box-shadow: var(--sh-raised-hover);
+    }
+  }
+  :is(.tile, a.card, button.card):active {
+    translate: 0 1px;
+    box-shadow: var(--sh-raised);
+  }
+
+  /* Matte obsidian panel (stays dark in both modes) */
+  .dark-panel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 1.5rem;
+    color: var(--on-obsidian);
+    background: linear-gradient(180deg, var(--obsidian-2) 0%, var(--obsidian) 100%);
+    box-shadow: var(--sh-dark);
+  }
+
+  /* ---- Buttons ---- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    padding: 0.62rem 1.15rem;
+    font-size: 0.84rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition:
+      background-color 0.2s,
+      color 0.2s,
+      box-shadow 0.25s,
+      translate 0.2s;
+  }
+  .btn:active:not(:disabled) {
+    translate: 0 1px;
+  }
+  .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  /* Primary and dark: obsidian pill that presses in */
+  .btn-primary,
+  .btn-dark {
+    color: var(--on-obsidian);
+    background: linear-gradient(180deg, var(--obsidian-2) 0%, var(--obsidian) 100%);
+    box-shadow: var(--sh-dark);
+  }
+  .btn-primary:hover:not(:disabled),
+  .btn-dark:hover:not(:disabled) {
+    translate: 0 -1px;
+    box-shadow: 0 14px 28px rgb(30 29 27 / 0.26), inset 0 1px 0 rgb(255 255 255 / 0.18);
+  }
+  .btn-primary:active:not(:disabled),
+  .btn-dark:active:not(:disabled) {
+    box-shadow: 0 3px 8px rgb(30 29 27 / 0.22), inset 0 1px 2px rgb(0 0 0 / 0.35);
+  }
+  html[data-mode="dark"] :is(.btn-primary, .btn-dark) {
+    color: var(--obsidian);
+    background: linear-gradient(180deg, #f7f5f1 0%, #e6e1d9 100%);
+    box-shadow: 0 8px 20px rgb(0 0 0 / 0.45), inset 0 1px 0 rgb(255 255 255 / 0.9);
+  }
+  /* Secondary: soft raised pill */
+  .btn-ghost {
+    color: var(--ink-2);
+    border: 1px solid var(--hairline);
+    background: linear-gradient(180deg, var(--raised-top) 0%, var(--raised-bottom) 100%);
+    box-shadow: 4px 5px 12px rgb(45 38 28 / calc(0.07 * var(--shadow-strength))), -3px -3px 8px var(--highlight), inset 0 1px 0 var(--highlight);
+  }
+  .btn-ghost:hover:not(:disabled) {
+    color: var(--ink);
+    translate: 0 -1px;
+  }
+  .btn-ghost:active:not(:disabled) {
+    background: var(--well);
+    box-shadow: var(--sh-inset);
+  }
+  /* Round icon button */
+  .btn-round {
+    display: inline-flex;
+    height: 2.5rem;
+    width: 2.5rem;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    color: var(--ink-2);
+    border: 1px solid var(--hairline);
+    background: linear-gradient(180deg, var(--raised-top) 0%, var(--raised-bottom) 100%);
+    box-shadow: 3px 4px 10px rgb(45 38 28 / 0.08), -2px -2px 6px var(--highlight), inset 0 1px 0 var(--highlight);
+    cursor: pointer;
+    transition:
+      color 0.2s,
+      translate 0.2s,
+      box-shadow 0.2s;
+  }
+  .btn-round:hover {
+    color: var(--ink);
+    translate: 0 -1px;
+  }
+  .btn-round:active {
+    translate: 0 1px;
+    box-shadow: var(--sh-inset);
+  }
+
+  /* ---- Segmented control: recessed groove, the chosen option pops out ---- */
+  .seg {
+    display: inline-flex;
+    gap: 0.2rem;
+    border-radius: 9999px;
+    background: var(--well);
+    padding: 0.3rem;
+    box-shadow: var(--sh-inset);
+  }
+  .seg-item {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 9999px;
+    padding: 0.42rem 0.95rem;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--muted);
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+  .seg-item:hover {
+    color: var(--ink);
+  }
+  .seg-item[aria-selected="true"] {
+    color: var(--ink);
+  }
+  .seg-pill {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    border-radius: 9999px;
+    background: linear-gradient(180deg, var(--raised-top) 0%, var(--raised-bottom) 100%);
+    box-shadow: 2px 3px 8px rgb(45 38 28 / 0.12), inset 0 1px 0 var(--highlight);
+  }
+
+  /* ---- Inputs: recessed wells ---- */
+  .field {
+    width: 100%;
+    border: 1px solid transparent;
+    background: var(--well);
+    border-radius: 0.95rem;
+    padding: 0.58rem 0.85rem;
+    font-size: 0.875rem;
+    color: var(--ink);
+    outline: none;
+    box-shadow: var(--sh-inset);
+    transition:
+      border-color 0.2s,
+      box-shadow 0.2s,
+      background-color 0.3s;
+  }
+  .field::placeholder {
+    color: var(--subtle);
+  }
+  .field:focus {
+    border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+    box-shadow: var(--sh-inset), var(--focus-halo);
+  }
+  .field:disabled {
+    opacity: 0.7;
+  }
+
+  /* Active item in the obsidian navigation: a raised ivory pill */
+  .rail-pill {
+    background: linear-gradient(180deg, #faf8f5 0%, #ebe6de 100%);
+    box-shadow: 0 6px 14px rgb(0 0 0 / 0.35), inset 0 1px 0 rgb(255 255 255 / 0.95);
+  }
+
+  /* ---- Progress groove ---- */
+  .track {
+    background: var(--well);
+    box-shadow: var(--sh-inset);
+  }
+
+  /* ---- Empty / add slot ---- */
+  .well-dashed {
+    border: 1.5px dashed var(--hairline-2);
+    background: var(--well);
+    box-shadow: var(--sh-inset);
+  }
+
+  .label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+}
+
+:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--accent) 80%, var(--ink));
+  outline-offset: 3px;
+}
+
+/* Thin, themed scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--hairline-2) transparent;
+}
+
+@keyframes sheen {
+  from {
+    background-position: -200% 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+}
+.progress-live {
+  background-image: linear-gradient(90deg, var(--accent) 0%, color-mix(in srgb, var(--accent) 45%, white) 50%, var(--accent) 100%);
+  background-size: 200% 100%;
+  animation: sheen 1.6s linear infinite;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+/* Children settle in one after another */
+.stagger > * {
+  animation: rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.stagger > *:nth-child(2) { animation-delay: 60ms; }
+.stagger > *:nth-child(3) { animation-delay: 120ms; }
+.stagger > *:nth-child(4) { animation-delay: 180ms; }
+.stagger > *:nth-child(n + 5) { animation-delay: 240ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-live,
+  .rise,
+  .stagger > * {
+    animation: none;
+  }
+  .card,
+  .tile,
+  .btn,
+  .btn-round {
+    transition: none;
+    translate: none !important;
+    scale: none !important;
+  }
+}
+
+/* Phones: grid columns may shrink below their content, so text wraps instead of overflowing. */
+main .grid > * {
+  min-width: 0;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+}
+
+/* Section headings: the interface face, semibold. */
+.font-display {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}

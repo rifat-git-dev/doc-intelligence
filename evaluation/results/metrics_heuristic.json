@@ -1,0 +1,87 @@
+{
+  "run_at": "2026-12-18T19:53:18+00:00",
+  "extractor": "heuristic",
+  "llm_model": null,
+  "embedding_backend": "fastembed",
+  "documents": 33,
+  "invoices_labelled": 46,
+  "field_accuracy_pct": 92.7,
+  "field_accuracy_by_field_pct": {
+    "invoice_number": 93.5,
+    "invoice_date": 82.6,
+    "supplier_name": 95.7,
+    "customer_name": 95.7,
+    "subtotal": 91.3,
+    "tax": 97.8,
+    "total": 97.8,
+    "currency": 87.0
+  },
+  "invoice_detection_rate_pct": 97.8,
+  "invoice_exact_match_pct": 76.1,
+  "line_item_recall_pct": 65.1,
+  "validation_rule_recall_pct": 100.0,
+  "false_error_flags_on_correct_invoices": "1/31",
+  "document_success_rate_pct": 100.0,
+  "failure_handling_pct": 100.0,
+  "unexpected_failure_rate_pct": 0.0,
+  "processing_ms": {
+    "mean": 1578,
+    "median": 399,
+    "p95": 4128,
+    "max": 5509
+  },
+  "batch_wall_clock_seconds": 28.2,
+  "by_document_type": {
+    "corrupted": {
+      "documents": 3,
+      "field_accuracy_pct": null,
+      "median_processing_ms": 66
+    },
+    "csv": {
+      "documents": 1,
+      "field_accuracy_pct": 100.0,
+      "median_processing_ms": 309
+    },
+    "image": {
+      "documents": 4,
+      "field_accuracy_pct": 68.8,
+      "median_processing_ms": 3380
+    },
+    "image-poor": {
+      "documents": 1,
+      "field_accuracy_pct": 0.0,
+      "median_processing_ms": 2761
+    },
+    "pdf-digital": {
+      "documents": 14,
+      "field_accuracy_pct": 100.0,
+      "median_processing_ms": 129
+    },
+    "pdf-multi": {
+      "documents": 1,
+      "field_accuracy_pct": 100.0,
+      "median_processing_ms": 614
+    },
+    "pdf-scanned": {
+      "documents": 6,
+      "field_accuracy_pct": 85.4,
+      "median_processing_ms": 3744
+    },
+    "tiff": {
+      "documents": 1,
+      "field_accuracy_pct": 87.5,
+      "median_processing_ms": 5509
+    },
+    "xls": {
+      "documents": 1,
+      "field_accuracy_pct": 100.0,
+      "median_processing_ms": 399
+    },
+    "xlsx": {
+      "documents": 1,
+      "field_accuracy_pct": 100.0,
+      "median_processing_ms": 1857
+    }
+  },
+  "errors": []
+}

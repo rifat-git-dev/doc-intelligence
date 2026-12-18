@@ -1,0 +1,5 @@
+invoice_number,invoice_date,supplier_name,customer_name,subtotal,tax,total,currency
+INV-00041,2026-01-04,Summit Software GmbH,Hope Nursing Agency,3296.30,659.26,3955.56,EUR
+INV20250042,2026-05-17,Sunrise Medical Supplies,Silverline Rehab,1091.16,163.67,1254.83,USD
+20250043,2025-03-29,Northwind Traders Ltd,Lakeside Clinic,1241.04,186.16,1427.20,USD
+INV20260044,2025-01-02,Crescent Print House,Maple Senior Living,2319.95,463.99,2783.94,GBP

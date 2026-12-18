@@ -1,0 +1,1671 @@
+{
+  "digital_01.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV20260001",
+        "invoice_date": "2025-02-08",
+        "supplier_name": "Sunrise Medical Supplies",
+        "customer_name": "Acme Health Group",
+        "subtotal": 388.86,
+        "tax": 29.16,
+        "total": 418.02,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Delivery charge",
+            "quantity": 2,
+            "unit_price": 34.64,
+            "amount": 69.28
+          },
+          {
+            "description": "Office chair",
+            "quantity": 2,
+            "unit_price": 138.51,
+            "amount": 277.02
+          },
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 1,
+            "unit_price": 42.56,
+            "amount": 42.56
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "digital_02.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV20260002",
+        "invoice_date": "2026-08-20",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 116.65,
+        "tax": 0.0,
+        "total": 116.65,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Bed linen set",
+            "quantity": 1,
+            "unit_price": 39.81,
+            "amount": 39.81
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 2,
+            "unit_price": 38.42,
+            "amount": 76.84
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "digital_03.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "SI20260003",
+        "invoice_date": "2025-07-30",
+        "supplier_name": "Harbor Freight Partners",
+        "customer_name": "Silverline Rehab",
+        "subtotal": 2190.36,
+        "tax": 109.52,
+        "total": 2299.88,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Network switch 24-port",
+            "quantity": 2,
+            "unit_price": 304.15,
+            "amount": 608.3
+          },
+          {
+            "description": "Wheelchair rental (week)",
+            "quantity": 9,
+            "unit_price": 80.81,
+            "amount": 727.29
+          },
+          {
+            "description": "Cleaning service visit",
+            "quantity": 3,
+            "unit_price": 72.37,
+            "amount": 217.11
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 10,
+            "unit_price": 29.17,
+            "amount": 291.7
+          },
+          {
+            "description": "First aid kit",
+            "quantity": 6,
+            "unit_price": 23.9,
+            "amount": 143.4
+          },
+          {
+            "description": "Bed linen set",
+            "quantity": 12,
+            "unit_price": 16.88,
+            "amount": 202.56
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "digital_04.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV20260004",
+        "invoice_date": "2025-03-16",
+        "supplier_name": "Apex Logistics Inc",
+        "customer_name": "Brightway Home Services",
+        "subtotal": 2603.81,
+        "tax": 260.38,
+        "total": 2874.19,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Cleaning service visit",
+            "quantity": 12,
+            "unit_price": 153.58,
+            "amount": 1842.96
+          },
+          {
+            "description": "IT support hours",
+            "quantity": 2,
+            "unit_price": 83.83,
+            "amount": 167.66
+          },
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 9,
+            "unit_price": 14.93,
+            "amount": 134.37
+          },
+          {
+            "description": "Wheelchair rental (week)",
+            "quantity": 6,
+            "unit_price": 76.47,
+            "amount": 458.82
+          }
+        ],
+        "expected_rules": [
+          "total_mismatch"
+        ]
+      }
+    ]
+  },
+  "digital_05.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV20260005",
+        "invoice_date": "2025-03-08",
+        "supplier_name": "Summit Software GmbH",
+        "customer_name": "Silverline Rehab",
+        "subtotal": 1698.28,
+        "tax": 0.0,
+        "total": 1698.28,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 6,
+            "unit_price": 27.18,
+            "amount": 163.08
+          },
+          {
+            "description": "Office chair",
+            "quantity": 6,
+            "unit_price": 175.1,
+            "amount": 1050.6
+          },
+          {
+            "description": "Nitrile gloves (100 pcs)",
+            "quantity": 10,
+            "unit_price": 12.38,
+            "amount": 123.8
+          },
+          {
+            "description": "Bed linen set",
+            "quantity": 2,
+            "unit_price": 40.2,
+            "amount": 80.4
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 5,
+            "unit_price": 56.08,
+            "amount": 280.4
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "digital_06.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV-00006",
+        "invoice_date": "2025-03-24",
+        "supplier_name": "Crescent Print House",
+        "customer_name": "Evergreen Care Center",
+        "subtotal": 1072.95,
+        "tax": 160.94,
+        "total": 1233.89,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "First aid kit",
+            "quantity": 6,
+            "unit_price": 26.72,
+            "amount": 160.32
+          },
+          {
+            "description": "Office chair",
+            "quantity": 2,
+            "unit_price": 158.99,
+            "amount": 317.98
+          },
+          {
+            "description": "Hand sanitizer 5L",
+            "quantity": 4,
+            "unit_price": 25.83,
+            "amount": 103.32
+          },
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 3,
+            "unit_price": 37.94,
+            "amount": 113.82
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 7,
+            "unit_price": 53.93,
+            "amount": 377.51
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "digital_07.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV-00007",
+        "invoice_date": "2025-03-26",
+        "supplier_name": "Apex Logistics Inc",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 2192.64,
+        "tax": 164.45,
+        "total": 2357.09,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Network switch 24-port",
+            "quantity": 5,
+            "unit_price": 340.73,
+            "amount": 1703.65
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 6,
+            "unit_price": 30.48,
+            "amount": 182.88
+          },
+          {
+            "description": "Bed linen set",
+            "quantity": 7,
+            "unit_price": 43.73,
+            "amount": 306.11
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "digital_08.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "BL20260008",
+        "invoice_date": "2026-07-02",
+        "supplier_name": "Apex Logistics Inc",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 1140.45,
+        "tax": 171.07,
+        "total": 1311.52,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Software licence (seat)",
+            "quantity": 10,
+            "unit_price": 38.49,
+            "amount": 389.9
+          },
+          {
+            "description": "Network switch 24-port",
+            "quantity": 5,
+            "unit_price": 151.11,
+            "amount": 755.55
+          }
+        ],
+        "expected_rules": [
+          "line_items_mismatch"
+        ]
+      }
+    ]
+  },
+  "digital_09.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "20250009",
+        "invoice_date": "2026-01-08",
+        "supplier_name": "Bluefield Office Supplies",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 1802.99,
+        "tax": 90.15,
+        "total": 1893.14,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Delivery charge",
+            "quantity": 11,
+            "unit_price": 22.01,
+            "amount": 242.11
+          },
+          {
+            "description": "First aid kit",
+            "quantity": 4,
+            "unit_price": 22.69,
+            "amount": 90.76
+          },
+          {
+            "description": "Network switch 24-port",
+            "quantity": 4,
+            "unit_price": 268.97,
+            "amount": 1075.88
+          },
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 2,
+            "unit_price": 12.76,
+            "amount": 25.52
+          },
+          {
+            "description": "Nitrile gloves (100 pcs)",
+            "quantity": 1,
+            "unit_price": 6.82,
+            "amount": 6.82
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 10,
+            "unit_price": 36.19,
+            "amount": 361.9
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "digital_10.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "SI20260010",
+        "invoice_date": "2026-05-07",
+        "supplier_name": "Bluefield Office Supplies",
+        "customer_name": "Lakeside Clinic",
+        "subtotal": 1769.42,
+        "tax": 265.41,
+        "total": 2034.83,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Office chair",
+            "quantity": 10,
+            "unit_price": 138.27,
+            "amount": 1382.7
+          },
+          {
+            "description": "Cleaning service visit",
+            "quantity": 2,
+            "unit_price": 73.84,
+            "amount": 147.68
+          },
+          {
+            "description": "Hand sanitizer 5L",
+            "quantity": 8,
+            "unit_price": 29.88,
+            "amount": 239.04
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "digital_11.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "BL20250011",
+        "invoice_date": "2026-06-25",
+        "supplier_name": "Riverbank Hardware",
+        "customer_name": "Maple Senior Living",
+        "subtotal": 1891.59,
+        "tax": 94.58,
+        "total": 1986.17,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Toner cartridge",
+            "quantity": 3,
+            "unit_price": 76.14,
+            "amount": 228.42
+          },
+          {
+            "description": "Cleaning service visit",
+            "quantity": 4,
+            "unit_price": 174.12,
+            "amount": 696.48
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 9,
+            "unit_price": 51.77,
+            "amount": 465.93
+          },
+          {
+            "description": "First aid kit",
+            "quantity": 12,
+            "unit_price": 41.73,
+            "amount": 500.76
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "digital_12.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "SI20250012",
+        "invoice_date": "2025-09-03",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Silverline Rehab",
+        "subtotal": 657.81,
+        "tax": 49.34,
+        "total": 707.15,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Hand sanitizer 5L",
+            "quantity": 9,
+            "unit_price": 21.75,
+            "amount": 195.75
+          },
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 9,
+            "unit_price": 12.62,
+            "amount": 113.58
+          },
+          {
+            "description": "IT support hours",
+            "quantity": 4,
+            "unit_price": 87.12,
+            "amount": 348.48
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "batch_multi_invoice.pdf": {
+    "type": "pdf-multi",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "BL20260013",
+        "invoice_date": "2026-04-03",
+        "supplier_name": "Bluefield Office Supplies",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 224.55,
+        "tax": 22.46,
+        "total": 247.01,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 5,
+            "unit_price": 30.75,
+            "amount": 153.75
+          },
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 4,
+            "unit_price": 17.7,
+            "amount": 70.8
+          }
+        ],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "INV20260014",
+        "invoice_date": "2025-03-28",
+        "supplier_name": "Riverbank Hardware",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 1534.24,
+        "tax": 153.42,
+        "total": 1687.66,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Software licence (seat)",
+            "quantity": 4,
+            "unit_price": 60.72,
+            "amount": 242.88
+          },
+          {
+            "description": "IT support hours",
+            "quantity": 10,
+            "unit_price": 106.44,
+            "amount": 1064.4
+          },
+          {
+            "description": "Hand sanitizer 5L",
+            "quantity": 8,
+            "unit_price": 28.37,
+            "amount": 226.96
+          }
+        ],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "INV-00015",
+        "invoice_date": "2025-06-12",
+        "supplier_name": "Apex Logistics Inc",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 1630.66,
+        "tax": 81.53,
+        "total": 1712.19,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Delivery charge",
+            "quantity": 6,
+            "unit_price": 12.6,
+            "amount": 75.6
+          },
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 12,
+            "unit_price": 13.54,
+            "amount": 162.48
+          },
+          {
+            "description": "Office chair",
+            "quantity": 7,
+            "unit_price": 198.94,
+            "amount": 1392.58
+          }
+        ],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "INV-00016",
+        "invoice_date": "2026-03-21",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 3438.21,
+        "tax": 257.87,
+        "total": 3696.08,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "First aid kit",
+            "quantity": 10,
+            "unit_price": 59.21,
+            "amount": 592.1
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 11,
+            "unit_price": 94.37,
+            "amount": 1038.07
+          },
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 3,
+            "unit_price": 15.68,
+            "amount": 47.04
+          },
+          {
+            "description": "Office chair",
+            "quantity": 3,
+            "unit_price": 83.42,
+            "amount": 250.26
+          },
+          {
+            "description": "Wheelchair rental (week)",
+            "quantity": 12,
+            "unit_price": 72.48,
+            "amount": 869.76
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 9,
+            "unit_price": 71.22,
+            "amount": 640.98
+          }
+        ],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "SI20260017",
+        "invoice_date": "2025-12-29",
+        "supplier_name": "Delta Facility Management",
+        "customer_name": "Lakeside Clinic",
+        "subtotal": 1359.87,
+        "tax": 0.0,
+        "total": 1359.87,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Cleaning service visit",
+            "quantity": 10,
+            "unit_price": 99.12,
+            "amount": 991.2
+          },
+          {
+            "description": "Bed linen set",
+            "quantity": 9,
+            "unit_price": 27.57,
+            "amount": 248.13
+          },
+          {
+            "description": "IT support hours",
+            "quantity": 3,
+            "unit_price": 40.18,
+            "amount": 120.54
+          }
+        ],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "INV-00018",
+        "invoice_date": "2025-09-12",
+        "supplier_name": "Meridian IT Services",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 2237.24,
+        "tax": 111.86,
+        "total": 2349.1,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Bed linen set",
+            "quantity": 3,
+            "unit_price": 20.17,
+            "amount": 60.51
+          },
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 8,
+            "unit_price": 34.72,
+            "amount": 277.76
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 2,
+            "unit_price": 66.18,
+            "amount": 132.36
+          },
+          {
+            "description": "Wheelchair rental (week)",
+            "quantity": 6,
+            "unit_price": 74.12,
+            "amount": 444.72
+          },
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 9,
+            "unit_price": 60.55,
+            "amount": 544.95
+          },
+          {
+            "description": "Network switch 24-port",
+            "quantity": 2,
+            "unit_price": 388.47,
+            "amount": 776.94
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "scanned_01.pdf": {
+    "type": "pdf-scanned",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV-00019",
+        "invoice_date": "2026-07-27",
+        "supplier_name": "Crescent Print House",
+        "customer_name": "Lakeside Clinic",
+        "subtotal": 2092.93,
+        "tax": 209.29,
+        "total": 2302.22,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Software licence (seat)",
+            "quantity": 10,
+            "unit_price": 97.03,
+            "amount": 970.3
+          },
+          {
+            "description": "Bed linen set",
+            "quantity": 10,
+            "unit_price": 30.36,
+            "amount": 303.6
+          },
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 12,
+            "unit_price": 25.48,
+            "amount": 305.76
+          },
+          {
+            "description": "Nitrile gloves (100 pcs)",
+            "quantity": 9,
+            "unit_price": 10.27,
+            "amount": 92.43
+          },
+          {
+            "description": "First aid kit",
+            "quantity": 8,
+            "unit_price": 40.31,
+            "amount": 322.48
+          },
+          {
+            "description": "Hand sanitizer 5L",
+            "quantity": 4,
+            "unit_price": 24.59,
+            "amount": 98.36
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "scanned_02.pdf": {
+    "type": "pdf-scanned",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV-00020",
+        "invoice_date": "2025-09-17",
+        "supplier_name": "Crescent Print House",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 1715.04,
+        "tax": 128.63,
+        "total": 1843.67,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (100 pcs)",
+            "quantity": 2,
+            "unit_price": 7.7,
+            "amount": 15.4
+          },
+          {
+            "description": "Office chair",
+            "quantity": 5,
+            "unit_price": 205.43,
+            "amount": 1027.15
+          },
+          {
+            "description": "IT support hours",
+            "quantity": 3,
+            "unit_price": 114.86,
+            "amount": 344.58
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 11,
+            "unit_price": 29.81,
+            "amount": 327.91
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "scanned_03.pdf": {
+    "type": "pdf-scanned",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "SI20260021",
+        "invoice_date": "2025-01-19",
+        "supplier_name": "Delta Facility Management",
+        "customer_name": "Maple Senior Living",
+        "subtotal": 1916.51,
+        "tax": 0.0,
+        "total": 1916.51,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Wheelchair rental (week)",
+            "quantity": 9,
+            "unit_price": 60.19,
+            "amount": 541.71
+          },
+          {
+            "description": "Office chair",
+            "quantity": 7,
+            "unit_price": 111.32,
+            "amount": 779.24
+          },
+          {
+            "description": "IT support hours",
+            "quantity": 6,
+            "unit_price": 42.84,
+            "amount": 257.04
+          },
+          {
+            "description": "First aid kit",
+            "quantity": 6,
+            "unit_price": 20.78,
+            "amount": 124.68
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 9,
+            "unit_price": 23.76,
+            "amount": 213.84
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "scanned_04.pdf": {
+    "type": "pdf-scanned",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "SI20250022",
+        "invoice_date": "2025-09-22",
+        "supplier_name": "Delta Facility Management",
+        "customer_name": "Silverline Rehab",
+        "subtotal": 1292.9,
+        "tax": 0.0,
+        "total": 1292.9,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "First aid kit",
+            "quantity": 5,
+            "unit_price": 30.88,
+            "amount": 154.4
+          },
+          {
+            "description": "Nitrile gloves (100 pcs)",
+            "quantity": 3,
+            "unit_price": 8.16,
+            "amount": 24.48
+          },
+          {
+            "description": "Network switch 24-port",
+            "quantity": 3,
+            "unit_price": 371.34,
+            "amount": 1114.02
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "scanned_05.pdf": {
+    "type": "pdf-scanned",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "BL20250023",
+        "invoice_date": "2025-04-01",
+        "supplier_name": "Orchid Cleaning Services",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 159.49,
+        "tax": 7.97,
+        "total": 167.46,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 3,
+            "unit_price": 13.95,
+            "amount": 41.85
+          },
+          {
+            "description": "Toner cartridge",
+            "quantity": 2,
+            "unit_price": 58.82,
+            "amount": 117.64
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "scanned_06.pdf": {
+    "type": "pdf-scanned",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "20250024",
+        "invoice_date": "2025-11-09",
+        "supplier_name": "Meridian IT Services",
+        "customer_name": "Silverline Rehab",
+        "subtotal": 1271.02,
+        "tax": 0.0,
+        "total": 1271.02,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 10,
+            "unit_price": 21.49,
+            "amount": 214.9
+          },
+          {
+            "description": "Hand sanitizer 5L",
+            "quantity": 9,
+            "unit_price": 24.77,
+            "amount": 222.93
+          },
+          {
+            "description": "Bed linen set",
+            "quantity": 2,
+            "unit_price": 44.08,
+            "amount": 88.16
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 5,
+            "unit_price": 11.51,
+            "amount": 57.55
+          },
+          {
+            "description": "Cleaning service visit",
+            "quantity": 4,
+            "unit_price": 171.87,
+            "amount": 687.48
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "image_01.png": {
+    "type": "image",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "SI20260025",
+        "invoice_date": "2026-03-19",
+        "supplier_name": "Delta Facility Management",
+        "customer_name": "Maple Senior Living",
+        "subtotal": 2400.42,
+        "tax": 120.02,
+        "total": 2520.44,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 1,
+            "unit_price": 8.26,
+            "amount": 8.26
+          },
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 9,
+            "unit_price": 32.88,
+            "amount": 295.92
+          },
+          {
+            "description": "Cleaning service visit",
+            "quantity": 4,
+            "unit_price": 121.71,
+            "amount": 486.84
+          },
+          {
+            "description": "Network switch 24-port",
+            "quantity": 4,
+            "unit_price": 402.35,
+            "amount": 1609.4
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "image_02.jpg": {
+    "type": "image",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "SI20250026",
+        "invoice_date": "2025-09-19",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Acme Health Group",
+        "subtotal": 2779.01,
+        "tax": 0.0,
+        "total": 2779.01,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Network switch 24-port",
+            "quantity": 11,
+            "unit_price": 187.72,
+            "amount": 2064.92
+          },
+          {
+            "description": "Toner cartridge",
+            "quantity": 6,
+            "unit_price": 108.73,
+            "amount": 652.38
+          },
+          {
+            "description": "First aid kit",
+            "quantity": 3,
+            "unit_price": 20.57,
+            "amount": 61.71
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "image_03.png": {
+    "type": "image",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "BL20260027",
+        "invoice_date": "2025-01-02",
+        "supplier_name": "Bluefield Office Supplies",
+        "customer_name": "Silverline Rehab",
+        "subtotal": 1883.87,
+        "tax": 141.29,
+        "total": 2025.16,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "IT support hours",
+            "quantity": 3,
+            "unit_price": 57.87,
+            "amount": 173.61
+          },
+          {
+            "description": "Toner cartridge",
+            "quantity": 1,
+            "unit_price": 58.43,
+            "amount": 58.43
+          },
+          {
+            "description": "Cleaning service visit",
+            "quantity": 6,
+            "unit_price": 176.71,
+            "amount": 1060.26
+          },
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 9,
+            "unit_price": 26.74,
+            "amount": 240.66
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 1,
+            "unit_price": 96.46,
+            "amount": 96.46
+          },
+          {
+            "description": "Wheelchair rental (week)",
+            "quantity": 5,
+            "unit_price": 50.89,
+            "amount": 254.45
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "image_04.jpg": {
+    "type": "image",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "BL20250028",
+        "invoice_date": "2025-11-03",
+        "supplier_name": "Bluefield Office Supplies",
+        "customer_name": "Lakeside Clinic",
+        "subtotal": 257.18,
+        "tax": 12.86,
+        "total": 270.04,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Bed linen set",
+            "quantity": 2,
+            "unit_price": 22.93,
+            "amount": 45.86
+          },
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 2,
+            "unit_price": 10.01,
+            "amount": 20.02
+          },
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 10,
+            "unit_price": 19.13,
+            "amount": 191.3
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "image_poor_quality.jpg": {
+    "type": "image-poor",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV-00029",
+        "invoice_date": "2026-06-02",
+        "supplier_name": "Delta Facility Management",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 3326.25,
+        "tax": 0.0,
+        "total": 3326.25,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Toner cartridge",
+            "quantity": 12,
+            "unit_price": 83.31,
+            "amount": 999.72
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 3,
+            "unit_price": 28.24,
+            "amount": 84.72
+          },
+          {
+            "description": "Wheelchair rental (week)",
+            "quantity": 12,
+            "unit_price": 84.6,
+            "amount": 1015.2
+          },
+          {
+            "description": "Cleaning service visit",
+            "quantity": 11,
+            "unit_price": 111.51,
+            "amount": 1226.61
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "multipage.tiff": {
+    "type": "tiff",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV20250030",
+        "invoice_date": "2026-07-26",
+        "supplier_name": "Summit Software GmbH",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 175.72,
+        "tax": 26.36,
+        "total": 202.08,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 3,
+            "unit_price": 35.2,
+            "amount": 105.6
+          },
+          {
+            "description": "First aid kit",
+            "quantity": 2,
+            "unit_price": 35.06,
+            "amount": 70.12
+          }
+        ],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "INV-00031",
+        "invoice_date": "2025-09-29",
+        "supplier_name": "Riverbank Hardware",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 1002.12,
+        "tax": 50.11,
+        "total": 1052.23,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 12,
+            "unit_price": 43.18,
+            "amount": 518.16
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 9,
+            "unit_price": 31.8,
+            "amount": 286.2
+          },
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 9,
+            "unit_price": 8.92,
+            "amount": 80.28
+          },
+          {
+            "description": "Nitrile gloves (100 pcs)",
+            "quantity": 12,
+            "unit_price": 9.79,
+            "amount": 117.48
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "ledger.xlsx": {
+    "type": "xlsx",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "20250032",
+        "invoice_date": "2025-03-21",
+        "supplier_name": "Harbor Freight Partners",
+        "customer_name": "Maple Senior Living",
+        "subtotal": 2221.3,
+        "tax": 166.6,
+        "total": 2387.9,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Software licence (seat)",
+            "quantity": 5,
+            "unit_price": 81.76,
+            "amount": 408.8
+          },
+          {
+            "description": "Office chair",
+            "quantity": 10,
+            "unit_price": 181.25,
+            "amount": 1812.5
+          }
+        ],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "BL20250033",
+        "invoice_date": "2025-07-24",
+        "supplier_name": "Crescent Print House",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 2003.95,
+        "tax": 400.79,
+        "total": 2404.74,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Blood pressure monitor",
+            "quantity": 5,
+            "unit_price": 83.49,
+            "amount": 417.45
+          },
+          {
+            "description": "Wheelchair rental (week)",
+            "quantity": 2,
+            "unit_price": 74.61,
+            "amount": 149.22
+          },
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 11,
+            "unit_price": 31.22,
+            "amount": 343.42
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 12,
+            "unit_price": 63.22,
+            "amount": 758.64
+          },
+          {
+            "description": "Catering lunch (per person)",
+            "quantity": 8,
+            "unit_price": 14.52,
+            "amount": 116.16
+          },
+          {
+            "description": "Toner cartridge",
+            "quantity": 2,
+            "unit_price": 109.53,
+            "amount": 219.06
+          }
+        ],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "BL20250034",
+        "invoice_date": "2026-06-05",
+        "supplier_name": "Riverbank Hardware",
+        "customer_name": "Brightway Home Services",
+        "subtotal": 1627.65,
+        "tax": 0.0,
+        "total": 1627.65,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Nitrile gloves (100 pcs)",
+            "quantity": 7,
+            "unit_price": 7.68,
+            "amount": 53.76
+          },
+          {
+            "description": "Network switch 24-port",
+            "quantity": 4,
+            "unit_price": 170.15,
+            "amount": 680.6
+          },
+          {
+            "description": "Bed linen set",
+            "quantity": 2,
+            "unit_price": 19.25,
+            "amount": 38.5
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 9,
+            "unit_price": 44.37,
+            "amount": 399.33
+          },
+          {
+            "description": "Cleaning service visit",
+            "quantity": 6,
+            "unit_price": 75.91,
+            "amount": 455.46
+          }
+        ],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "BL20260035",
+        "invoice_date": "2025-01-02",
+        "supplier_name": "Sunrise Medical Supplies",
+        "customer_name": "Acme Health Group",
+        "subtotal": 1326.39,
+        "tax": 132.64,
+        "total": 1459.03,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "First aid kit",
+            "quantity": 1,
+            "unit_price": 58.0,
+            "amount": 58.0
+          },
+          {
+            "description": "Software licence (seat)",
+            "quantity": 11,
+            "unit_price": 58.36,
+            "amount": 641.96
+          },
+          {
+            "description": "Delivery charge",
+            "quantity": 5,
+            "unit_price": 31.82,
+            "amount": 159.1
+          },
+          {
+            "description": "Printer paper A4 (box)",
+            "quantity": 7,
+            "unit_price": 27.29,
+            "amount": 191.03
+          },
+          {
+            "description": "Wheelchair rental (week)",
+            "quantity": 6,
+            "unit_price": 46.05,
+            "amount": 276.3
+          }
+        ],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "BL20260036",
+        "invoice_date": "2025-03-20",
+        "supplier_name": "Meridian IT Services",
+        "customer_name": "Cottage Home Care",
+        "subtotal": 285.65,
+        "tax": 57.13,
+        "total": 342.78,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "First aid kit",
+            "quantity": 5,
+            "unit_price": 30.13,
+            "amount": 150.65
+          },
+          {
+            "description": "Toner cartridge",
+            "quantity": 2,
+            "unit_price": 67.5,
+            "amount": 135.0
+          }
+        ],
+        "expected_rules": []
+      }
+    ]
+  },
+  "register.xls": {
+    "type": "xls",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "20260037",
+        "invoice_date": "2026-03-23",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Brightway Home Services",
+        "subtotal": 934.77,
+        "tax": 93.48,
+        "total": 1028.25,
+        "currency": "EUR",
+        "line_items": [],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "INV20260038",
+        "invoice_date": "2025-03-24",
+        "supplier_name": "Crescent Print House",
+        "customer_name": "Lakeside Clinic",
+        "subtotal": 527.33,
+        "tax": 0.0,
+        "total": 527.33,
+        "currency": "USD",
+        "line_items": [],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "INV20250039",
+        "invoice_date": "2026-02-08",
+        "supplier_name": "Summit Software GmbH",
+        "customer_name": "Lakeside Clinic",
+        "subtotal": 1627.52,
+        "tax": 325.5,
+        "total": 1953.02,
+        "currency": "EUR",
+        "line_items": [],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "INV-00040",
+        "invoice_date": "2025-07-17",
+        "supplier_name": "Bluefield Office Supplies",
+        "customer_name": "Lakeside Clinic",
+        "subtotal": 779.14,
+        "tax": 155.83,
+        "total": 934.97,
+        "currency": "USD",
+        "line_items": [],
+        "expected_rules": []
+      }
+    ]
+  },
+  "export.csv": {
+    "type": "csv",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "INV-00041",
+        "invoice_date": "2026-01-04",
+        "supplier_name": "Summit Software GmbH",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 3296.3,
+        "tax": 659.26,
+        "total": 3955.56,
+        "currency": "EUR",
+        "line_items": [],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "INV20250042",
+        "invoice_date": "2026-05-17",
+        "supplier_name": "Sunrise Medical Supplies",
+        "customer_name": "Silverline Rehab",
+        "subtotal": 1091.16,
+        "tax": 163.67,
+        "total": 1254.83,
+        "currency": "USD",
+        "line_items": [],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "20250043",
+        "invoice_date": "2025-03-29",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Lakeside Clinic",
+        "subtotal": 1241.04,
+        "tax": 186.16,
+        "total": 1427.2,
+        "currency": "USD",
+        "line_items": [],
+        "expected_rules": []
+      },
+      {
+        "invoice_number": "INV20260044",
+        "invoice_date": "2025-01-02",
+        "supplier_name": "Crescent Print House",
+        "customer_name": "Maple Senior Living",
+        "subtotal": 2319.95,
+        "tax": 463.99,
+        "total": 2783.94,
+        "currency": "GBP",
+        "line_items": [],
+        "expected_rules": []
+      }
+    ]
+  },
+  "duplicate_a.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "SI20250045",
+        "invoice_date": "2026-05-26",
+        "supplier_name": "Meridian IT Services",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 841.0,
+        "tax": 63.08,
+        "total": 904.08,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Software licence (seat)",
+            "quantity": 9,
+            "unit_price": 43.28,
+            "amount": 389.52
+          },
+          {
+            "description": "Bed linen set",
+            "quantity": 7,
+            "unit_price": 36.14,
+            "amount": 252.98
+          },
+          {
+            "description": "IT support hours",
+            "quantity": 5,
+            "unit_price": 39.7,
+            "amount": 198.5
+          }
+        ],
+        "expected_rules": [
+          "duplicate_invoice"
+        ]
+      }
+    ]
+  },
+  "duplicate_b.pdf": {
+    "type": "pdf-digital",
+    "expect": "success",
+    "invoices": [
+      {
+        "invoice_number": "SI20250045",
+        "invoice_date": "2026-05-26",
+        "supplier_name": "Meridian IT Services",
+        "customer_name": "Hope Nursing Agency",
+        "subtotal": 841.0,
+        "tax": 63.08,
+        "total": 904.08,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Software licence (seat)",
+            "quantity": 9,
+            "unit_price": 43.28,
+            "amount": 389.52
+          },
+          {
+            "description": "Bed linen set",
+            "quantity": 7,
+            "unit_price": 36.14,
+            "amount": 252.98
+          },
+          {
+            "description": "IT support hours",
+            "quantity": 5,
+            "unit_price": 39.7,
+            "amount": 198.5
+          }
+        ],
+        "expected_rules": [
+          "duplicate_invoice"
+        ]
+      }
+    ]
+  },
+  "corrupted_truncated.pdf": {
+    "type": "corrupted",
+    "expect": "failure_or_review",
+    "invoices": []
+  },
+  "corrupted_header.pdf": {
+    "type": "corrupted",
+    "expect": "failure",
+    "invoices": []
+  },
+  "corrupted_garbage.xlsx": {
+    "type": "corrupted",
+    "expect": "failure",
+    "invoices": []
+  }
+}
