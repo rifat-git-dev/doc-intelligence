@@ -6,7 +6,7 @@ The assessment asks candidates to disclose how AI tools were used. This page des
 
 | Tool | Used for |
 |---|---|
-| AI coding assistant | Pair programming: architecture, writing code, tests, the evaluation harness and the documentation; running tests and the app; debugging and code review |
+| Claude Code (Anthropic) | Pair programming: architecture, writing code, tests, the evaluation harness and the documentation; running tests and the app; debugging and code review |
 | Google Gemini API (free key) | Inside the product, as the invoice extraction model (see [ai_prompts.md](ai_prompts.md)) |
 
 ## How the work was split
@@ -16,7 +16,7 @@ build a distinctive and easy-to-use interface, keep it fast and responsive, trea
 first-class requirement, and have the result audited and debugged to a senior-engineer standard. Directed
 the work and decided what was submitted.
 
-**AI assistant.** Proposed the architecture and technology choices, then wrote most of the code, the
+**AI assistant (Claude Code).** Proposed the architecture and technology choices, then wrote most of the code, the
 tests, the synthetic dataset generator, the evaluation script and the documentation. It ran the test
 suite, the linters, the evaluation and the application in a browser, and fixed the defects it found.
 Examples of issues found and fixed this way:
