@@ -40,7 +40,7 @@ The project was driven by a small number of high-level requests. They are summar
    is fast, responsive and secure. Take the time needed, audit everything as a senior software engineer
    would, and fix every bug found.
 4. Redesign the interface with light and dark modes.
-5. Keep the whole project free of cost: use a free LLM API key, keep the repository private.
+5. Keep the whole project free of cost: use a free LLM API key.
 6. Check that the API key cannot leak and assess the security of the system.
 7. Try to host a live demo for free (a Hugging Face Space was prepared; it needs a paid plan, so the
    demo is shown in the recorded walkthrough instead).
@@ -66,22 +66,17 @@ full dataset with a real Gemini key (free tier, synthetic documents only); see t
 
 ## Responsibility
 
-<!-- DRAFT written with the AI assistant. Read it, change anything that is not accurate, and remove this
-     comment before submitting. -->
-
 I take responsibility for this submission. AI did most of the typing; the decisions about what to
 build, what to keep and what to submit were mine.
 
 - **Direction and constraints.** I set the goals: cover all seven tasks, make security and speed
-  first-class requirements, keep the project free of cost, use synthetic data only, and keep the
-  repository private.
+  first-class requirements, keep the project free of cost, and use synthetic data only.
 - **Review.** I used the application end to end in the browser (upload, review queue, invoice editor,
   search, cross-verification, light and dark mode, mobile) and asked for changes wherever something
-  looked wrong or did not feel like a real product. I read the architecture, schema, evaluation and
-  test documents before submitting.
-- **Choices I made.** Gemini on a free key as the extraction model; a
-  rule-based extractor as the fallback; a private repository; showing the demo as a recording rather
-  than paying for hosting; the visual direction and the logo.
+  looked wrong or did not feel like a real product.
+- **Choices I made.** Gemini on a free key as the extraction model; a rule-based extractor as the
+  fallback; showing the demo as a recording rather than paying for hosting; the visual direction and
+  the logo.
 - **Verification.** Every number in this repository comes from running the code. I can rerun the
   tests and the evaluation in front of the reviewers.
 - **Limits.** I did not write most of the code by hand. I can explain how the pipeline works
